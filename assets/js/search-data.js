@@ -60,6 +60,11 @@ ninja.data = [{
           description: "The closing demonstrator for Mercedes-Benz AG in the nxtAIM research programme: auto-labeling that turned 1,500 driving episodes into 3D occupancy training data with no human annotation, for half of a $15,000 compute budget.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/occupancy-auto-labeling-pipeline/";
+            },},{id: "projects-ago-real-vehicle-closed-loop-deployment-of-open-vocabulary-3d-occupancy",
+          title: 'AGO++: Real-Vehicle Closed-Loop Deployment of Open-Vocabulary 3D Occupancy',
+          description: "My ICCV 2025 occupancy model, rebuilt as a car-ready package and deployed on a Mercedes-Benz test vehicle, where it let the car drive around a waste bin in closed loop with three front cameras, a class for which nobody ever drew a label.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/open-vocabulary-occupancy-vehicle-deployment/";
             },},{
       id: 'light-theme',
       title: 'Change theme to light',
