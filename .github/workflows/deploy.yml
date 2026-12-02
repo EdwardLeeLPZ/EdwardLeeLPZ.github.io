@@ -52,7 +52,10 @@ jobs:
       - name: Setup Ruby 💎
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.3.5"
+          # A series, not a patch release: newer runner images ship only the
+          # latest patch of each series, so a pinned patch such as 3.3.5 stops
+          # installing (HTTP 404) as soon as ubuntu-latest moves on.
+          ruby-version: "3.3"
           bundler-cache: true
       - name: Update _config.yml ⚙️
         uses: fjogeleit/yaml-update-action@main

@@ -15,7 +15,7 @@
 
 set -euo pipefail
 
-RUBY_IMAGE="ruby:3.3.5"
+RUBY_IMAGE="ruby:3.3"
 DEFAULT_PORT=4000
 LIVERELOAD_PORT=35729
 
