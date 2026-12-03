@@ -3,7 +3,6 @@ layout: about
 title: Home
 permalink: /
 subtitle: PhD Researcher | Spatial Intelligence · Embodied AI · Foundation Models for Physical World
-hero_eyebrow: Research homepage of Peizheng Li
 hero_title: Peizheng Li
 primary_focus:
   - Spatial Intelligence

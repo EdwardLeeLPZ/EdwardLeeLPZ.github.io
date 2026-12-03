@@ -271,10 +271,12 @@ body:not(.home-page) .container[role="main"] {
   border-top: 1px solid #2a241f;
 }
 
+// Each section's title opens the section instead of standing in a column of its
+// own, so the entries get the full width of the content area.
 .cv-section {
   display: grid;
-  grid-template-columns: minmax(160px, 0.2fr) minmax(0, 1fr);
-  gap: clamp(1.6rem, 3.8vw, 3.2rem);
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.1rem;
   padding: clamp(1.55rem, 3.5vw, 2.3rem) 0;
   margin-bottom: 0;
   background: transparent;
@@ -581,11 +583,6 @@ span.badge-toc {
 }
 
 @media (max-width: 991.98px) {
-  .cv-section {
-    grid-template-columns: 1fr;
-    gap: 1rem;
-  }
-
   .cv-section__heading {
     position: static;
   }
