@@ -4,7 +4,7 @@
     - name: Full Name
       value: Peizheng Li
     - name: Location
-      value: Seattle, WA · Open to Remote / Relocation within the US
+      value: Seattle, WA · Open to Remote (US)
     - name: Email
       value: peizheng.li@yahoo.com
     - name: Homepage
@@ -44,11 +44,11 @@
       description:
         - title: '<a href="/projects/occupancy-auto-labeling-pipeline/">Large-Scale Open-Vocabulary 3D Occupancy Auto-Labeling</a> (<a href="https://nxtaim.de/">nxtAIM</a> Demo 2026, project leader)'
           contents:
-            - "Designed and built a scalable auto-labeling pipeline combining open-vocabulary 2D detection, semantic segmentation, LiDAR projection, and multi-frame fusion; generated 30,000 open-vocabulary labeled keyframes from 1,500 driving episodes without manual annotation. Cached GPU detections for CPU-only dataset regeneration in 4.6 h, reducing per-episode labeling cost by 36%."
+            - "Built a multi-frame camera-LiDAR fusion pipeline on production-fleet data, generating 30,000 open-vocabulary labeled keyframes from 1,500 driving episodes without manual annotation. Cached GPU detections for CPU-only dataset regeneration in 4.6 h, reducing per-episode labeling cost by 36%."
             - "Optimized geometric labeling and ground-truth-free validation: accelerated visibility computation by 19×, reduced ghost voxels by 87% on an audit set via voxel-level provenance and debugging, and verified 0.11% false free space vs. 2.18% for ray casting using held-out LiDAR."
         - title: '<a href="/projects/open-vocabulary-occupancy-vehicle-deployment/">AGO++: Real-Vehicle Deployment of Open-Vocabulary 3D Occupancy</a> (<a href="https://nxtaim.de/">nxtAIM</a> Demo 2026, project leader)'
           contents:
-            - "Owned model development from training to vehicle integration, demonstrating closed-loop avoidance of an obstacle class learned without manual labels using three front cameras on a Mercedes-Benz test vehicle. Improved single-frame rare-obstacle detection from 5% to 97% on recorded drives via data mining and copy-paste augmentation."
+            - "Led model training and vehicle integration, demonstrating closed-loop avoidance of an obstacle class learned without manual labels using three front cameras. Improved single-frame rare-obstacle detection from 5% to 97% on recorded drives via data mining and copy-paste augmentation."
             - "Reimplemented AGO in native PyTorch with a custom CUDA kernel and ~1,600 automated tests; accelerated training steps by 3.3× on 8 A100 GPUs, corrected fisheye projection errors, and verified exact onboard inference parity."
         - title: '<a href="https://edwardleelpz.github.io/AGO_Page/">AGO: Adaptive Grounding for Open-World 3D Occupancy</a> (ICCV 2025, first author)'
           contents:
@@ -58,11 +58,11 @@
           contents:
             - "Fine-tuned Qwen2.5-VL and LLaVA-1.5 with unified 3D positional encoding across visual tokens, language prompts, and ego history, enabling joint spatial reasoning and direct trajectory regression."
             - "Achieved a 0.23% collision rate on nuScenes and a 78.02 Driving Score on Bench2Drive, ranking second among the compared VLM-based planners in closed-loop evaluation."
-        - title: "Dyn3D-Drive: Dynamic Spatial Reasoning for VLA Driving (co-first author, under review)"
+        - title: "Dyn3D-Drive: Dynamic Spatial Reasoning for VLA Driving (co-first author)"
           contents:
             - "Extended spatial reasoning to dynamic scenes through unified spatiotemporal encoding of scene features and trajectory waypoints, enabling a single VLA model to reason over scene motion and iteratively refine driving plans."
             - "Achieved 90.9 / 56.3 EPDMS on NAVSIM navtest / navhard and the highest closed-loop success rate among compared VLA methods on Bench2Drive (77.73%)."
-        - title: "COURSE: Counterfactual World-Action Modeling for Driving (co-first author, under review)"
+        - title: "COURSE: Counterfactual World-Action Modeling for Driving (co-first author)"
           contents:
             - "Proposed counterfactual learning beyond expert trajectories, using scenario trees to jointly supervise world dynamics under alternative ego actions and recovery planning on predicted future states."
             - "Achieved 92.3 / 59.3 EPDMS on NAVSIM navtest / navhard and an 87.87 Driving Score on Bench2Drive, outperforming the compared world-model-based planners in closed-loop evaluation."

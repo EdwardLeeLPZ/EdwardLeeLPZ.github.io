@@ -15,7 +15,7 @@ research_pillars:
     text: Connecting vision, language, temporal signals, and spatial context for generalizable physical-world understanding.
   - title: World Model
     text: Modeling how scenes evolve, how agents move, and how actions may change the physical world.
-contact_heading: I am open to research scientist / research engineer positions in spatial AI, robotics, autonomous driving, and embodied intelligence, remote or relocating within the US.
+contact_heading: I am open to research scientist / research engineer positions in spatial AI, robotics, autonomous driving, and embodied intelligence, remote within the US.
 
 profile:
   align: right

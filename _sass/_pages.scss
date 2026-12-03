@@ -369,6 +369,16 @@ body:not(.home-page) .container[role="main"] {
   }
 }
 
+// The CV content starts below the .post top padding and the page header's own
+// top padding; start the table of contents at the same height so its first entry
+// lines up with the page title instead of floating above it. Two properties
+// rather than calc(a + b): the production CSS minifier strips the spaces around
+// "+" inside calc(), which makes the whole declaration invalid.
+.container:has(.cv) #toc-sidebar {
+  margin-top: clamp(2.5rem, 6vw, 4.5rem);
+  padding-top: 1.35rem;
+}
+
 .container:has(.cv) #toc-sidebar .nav > li > a,
 .container:has(.cv) nav[data-toggle="toc"] .nav > li > a,
 .container:has(.cv) nav[data-toggle="toc"] .nav-link.active {
