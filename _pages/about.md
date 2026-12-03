@@ -16,7 +16,7 @@ research_pillars:
     text: Connecting vision, language, temporal signals, and spatial context for generalizable physical-world understanding.
   - title: World Model
     text: Modeling how scenes evolve, how agents move, and how actions may change the physical world.
-contact_heading: I am open to research scientist / research engineer positions in spatial AI, robotics, autonomous driving, and embodied intelligence.
+contact_heading: I am open to research scientist / research engineer positions in spatial AI, robotics, autonomous driving, and embodied intelligence, remote or relocating within the US.
 
 profile:
   align: right
@@ -53,7 +53,7 @@ latest_posts:
 
 My research focuses on building autonomous systems that can perceive, model, and reliably act in the 3D physical world, spanning 3D/4D dynamics scene understanding, open world modeling, spatial intelligence and embodied systems.
 
-I am a PhD researcher at the [University of Tübingen](https://uni-tuebingen.de/en) and [Mercedes-Benz AG R&D](https://www.mercedes-benz.com/en/), advised by [Prof. Andreas Geiger](https://www.cvlibs.net/) and [Prof. Andreas Zell](https://uni-tuebingen.de/en/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/kognitive-systeme/the-chair/staff/prof-dr-andreas-zell/). My work bridges academic research and industrial-scale engineering, with publications at CVPR, ICCV, ECCV, ICML, IJCAI, and IROS as first or core author.
+I am a PhD candidate at the [University of Tübingen](https://uni-tuebingen.de/en), advised by [Prof. Andreas Geiger](https://www.cvlibs.net/) and [Prof. Andreas Zell](https://uni-tuebingen.de/en/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/kognitive-systeme/the-chair/staff/prof-dr-andreas-zell/). From 2021 to 2026 I spent five years in autonomous driving R&D at [Mercedes-Benz](https://www.mercedes-benz.com/en/), including 2023–2026 as an industrial PhD researcher, where I led large-scale auto-labeling on production-fleet data and a closed-loop deployment on a real test vehicle. My work bridges academic research and industrial-scale engineering, with publications at CVPR, ICCV, ECCV, ICML, IJCAI, and IROS as first or core author.
 
 > _Getting AI into the physical world is pretty cool I guess._
 > {: .about-slogan }

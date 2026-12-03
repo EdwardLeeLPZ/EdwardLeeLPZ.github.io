@@ -4,7 +4,7 @@
     - name: Full Name
       value: Peizheng Li
     - name: Location
-      value: Seattle, WA · Open to Relocation
+      value: Seattle, WA · Open to Remote / Relocation within the US
     - name: Email
       value: peizheng.li@yahoo.com
     - name: Homepage
@@ -39,27 +39,52 @@
     - title: Industrial Ph.D. Researcher
       institution: Mercedes-Benz Group AG, Stuttgart, Germany
       department: Scene Understanding Group, R&D
-      year: 2023 - Present
+      year: 2023 - 2026
+      maindescription: "Led research on open-world 3D perception, vision-language-action (VLA) models, and world-action models for autonomous driving; mentored 2 research interns and 1 master's student."
       description:
-        - "Lead a research line on open-world 3D occupancy, label-free 3D pseudo-labeling, and spatial VLMs for driving; co-author SeFlow (scene flow), TQD-Track (3D tracking), and G2DP (planning); mentor 2 research interns and 1 master's student."
-        - 'Open-vocabulary 3D occupancy auto-labeling (<a href="/projects/occupancy-auto-labeling-pipeline/">project page</a>): built and ran a label-free pipeline on production-fleet recordings (5 surround cameras + LiDAR) that fuses multi-frame LiDAR and 2D open-vocabulary semantics into 3D semantic voxel labels, then distills them into a single-frame model delivered to the vehicle team; labeled 1,500 episodes (30,000 keyframes) with no human annotation within a $5K labeling budget (full 42,538-clip archive est. $199K); validated free space without ground truth by split-episode LiDAR replay (0.11% false-free rate vs. 2.18% for forward ray casting); traced ghost voxels to an int16 cache overflow (87% fewer after the fix); cut per-episode cost 36%.'
-        - 'AGO (ICCV 2025, 1st author, <a href="https://edwardleelpz.github.io/AGO_Page/">project page</a>): open-world 3D occupancy trained without 3D annotation: 2D open-vocabulary masks lifted to 3D pseudo-labels via LiDAR projection, multi-frame aggregation, and ray casting; a modality adapter aligns 3D embeddings to VLM image embeddings for zero-shot and few-shot novel-class prediction; state of the art at publication on self-supervised Occ3D-nuScenes (+4.09 mIoU).'
-        - 'SpaceDrive (CVPR 2026, co-first author, <a href="https://zhenghao2519.github.io/SpaceDrive_Page/">project page</a>): E2E spatial VLA that replaces textual digit tokens with a unified 3D positional encoding, without dense BEV features; state-of-the-art nuScenes open-loop planning among VLA-based methods (0.32 m avg. L2 with ego status, 1.80 m without) and 78.02 driving score on Bench2Drive closed loop.'
-        - "COURSE (1st author, in preparation): world-action model for E2E driving trained on a counterfactual causal tree, where an action-conditioned latent transition model rolls logged scenes forward under alternative ego maneuvers to supervise the planner (NAVSIM)."
-        - "Scale training and evaluation on on-premise SLURM clusters and cloud (Flyte, Kubernetes, Azure, GCP); e.g., cut distillation step time 3.29× by caching frozen vision-language teacher targets."
-    - title: Master Student
+        - title: '<a href="/projects/occupancy-auto-labeling-pipeline/">Large-Scale Open-Vocabulary 3D Occupancy Auto-Labeling</a> (<a href="https://nxtaim.de/">nxtAIM</a> Demo 2026, project leader)'
+          contents:
+            - "Designed and built a scalable auto-labeling pipeline combining open-vocabulary 2D detection, semantic segmentation, LiDAR projection, and multi-frame fusion; generated 30,000 open-vocabulary labeled keyframes from 1,500 driving episodes without manual annotation. Cached GPU detections for CPU-only dataset regeneration in 4.6 h, reducing per-episode labeling cost by 36%."
+            - "Optimized geometric labeling and ground-truth-free validation: accelerated visibility computation by 19×, reduced ghost voxels by 87% on an audit set via voxel-level provenance and debugging, and verified 0.11% false free space vs. 2.18% for ray casting using held-out LiDAR."
+        - title: '<a href="/projects/open-vocabulary-occupancy-vehicle-deployment/">AGO++: Real-Vehicle Deployment of Open-Vocabulary 3D Occupancy</a> (<a href="https://nxtaim.de/">nxtAIM</a> Demo 2026, project leader)'
+          contents:
+            - "Owned model development from training to vehicle integration, demonstrating closed-loop avoidance of an obstacle class learned without manual labels using three front cameras on a Mercedes-Benz test vehicle. Improved single-frame rare-obstacle detection from 5% to 97% on recorded drives via data mining and copy-paste augmentation."
+            - "Reimplemented AGO in native PyTorch with a custom CUDA kernel and ~1,600 automated tests; accelerated training steps by 3.3× on 8 A100 GPUs, corrected fisheye projection errors, and verified exact onboard inference parity."
+        - title: '<a href="https://edwardleelpz.github.io/AGO_Page/">AGO: Adaptive Grounding for Open-World 3D Occupancy</a> (ICCV 2025, first author)'
+          contents:
+            - "Proposed adaptive grounding to accommodate both known and novel classes through voxel-text supervision on 3D pseudo-labels and modality-adaptive alignment of VLM features, without manual 3D annotations."
+            - "Achieved 19.23 mIoU on Occ3D-nuScenes (+4.09 points over the best prior closed-world self-supervised method) with 62.5M parameters; more than doubled novel-class mIoU in few-shot transfer (8.50 vs. 3.77)."
+        - title: '<a href="https://zhenghao2519.github.io/SpaceDrive_Page/">SpaceDrive: Spatially Aware VLMs for End-to-End Driving</a> (CVPR 2026, co-first author)'
+          contents:
+            - "Fine-tuned Qwen2.5-VL and LLaVA-1.5 with unified 3D positional encoding across visual tokens, language prompts, and ego history, enabling joint spatial reasoning and direct trajectory regression."
+            - "Achieved a 0.23% collision rate on nuScenes and a 78.02 Driving Score on Bench2Drive, ranking second among the compared VLM-based planners in closed-loop evaluation."
+        - title: "Dyn3D-Drive: Dynamic Spatial Reasoning for VLA Driving (co-first author, under review)"
+          contents:
+            - "Extended spatial reasoning to dynamic scenes through unified spatiotemporal encoding of scene features and trajectory waypoints, enabling a single VLA model to reason over scene motion and iteratively refine driving plans."
+            - "Achieved 90.9 / 56.3 EPDMS on NAVSIM navtest / navhard and the highest closed-loop success rate among compared VLA methods on Bench2Drive (77.73%)."
+        - title: "COURSE: Counterfactual World-Action Modeling for Driving (co-first author, under review)"
+          contents:
+            - "Proposed counterfactual learning beyond expert trajectories, using scenario trees to jointly supervise world dynamics under alternative ego actions and recovery planning on predicted future states."
+            - "Achieved 92.3 / 59.3 EPDMS on NAVSIM navtest / navhard and an 87.87 Driving Score on Bench2Drive, outperforming the compared world-model-based planners in closed-loop evaluation."
+    - title: Master's Thesis Intern
       institution: Mercedes-Benz Group AG, Stuttgart, Germany
       department: Scene Understanding Group, R&D
       year: 2022
       description:
-        - 'PowerBEV (IJCAI 2023, co-first author, <a href="https://github.com/EdwardLeeLPZ/PowerBEV/">project page</a>): camera-only E2E BEV perception and future instance prediction with Lift-Splat-Shoot view transformation and centripetal backward flow, replacing two-stage post-processing with one-step association; 62.5% / 39.3% IoU (short / long range) on nuScenes.'
-        - "Designed a multi-stage temporal GCN for the Waymo Occupancy and Flow Prediction Challenge; achieved 74.2% Flow-Grounded Occupancy AUC and ranked 4th on the leaderboard."
+        - title: '<a href="https://github.com/EdwardLeeLPZ/PowerBEV/">PowerBEV: Efficient BEV Instance Forecasting</a> (IJCAI 2023, co-first author)'
+          contents:
+            - "Replaced recurrent forecasting and instance matching with parallel CNNs and backward-flow warping; achieved 55.5 / 33.8 short-/long-range VPQ on nuScenes with 55% fewer FLOPs than FIERY."
+        - title: Waymo Occupancy and Flow Prediction Challenge (4th place)
+          contents:
+            - "Designed a multi-stage temporal GCN for occupancy and flow forecasting (74.2% Flow-Grounded Occupancy AUC)."
     - title: Research Intern
       institution: Mercedes-Benz Group AG, Stuttgart, Germany
       department: Scene Understanding Group, R&D
       year: 2021
       description:
-        - "Studied contextual bias in 2D object detection and domain adaptation; showed disruptive context reduced mAP by 5.37%, and built context-separation components for internal adaptation research."
+        - title: Contextual Bias in 2D Object Detection for Domain Adaptation
+          contents:
+            - "Measured a 5.37% mAP drop under disruptive context and built context-separation modules for domain adaptation."
 
 - title: Patents
   type: time_table
@@ -94,20 +119,18 @@
         - CUDA
         - C#
         - MATLAB
-        - Bash
-    - category: ML / Systems
+    - category: ML / Data Systems
       icon: fas fa-server
       items:
         - PyTorch
-        - TensorFlow
-        - OpenMMLab
-        - Distributed Training
-        - Docker
-        - Kubernetes
+        - Multi-GPU Distributed Training
         - Flyte
-        - W&B
-        - Azure
+        - Kubernetes
+        - SLURM
+        - Docker
         - GCP
+        - W&B
+        - Rerun
     - category: Research Areas
       icon: fas fa-brain
       items:
