@@ -14,6 +14,9 @@
   - firstname: ["Xieyuanli"]
     url: https://chen-xieyuanli.github.io/
 
+  - firstname: ["Chia-Ju"]
+    url: https://scholar.google.com/citations?user=Xka8lRcAAAAJ
+
 "gall":
   - firstname: ["Juergen", 'J{"u}rgen']
     url: https://pages.iai.uni-bonn.de/gall_juergen/
@@ -31,6 +34,9 @@
   - firstname: ["Lina"]
     url: https://github.com/LinaZhangUCLA
 
+  - firstname: ["Junge"]
+    url: https://scholar.google.com/citations?user=leLTiKcAAAAJ
+
 "yang":
   - firstname: ["Yi"]
     url: https://www.kth.se/profile/yiya?l=en
@@ -40,6 +46,12 @@
 
   - firstname: ["Bin"]
     url: https://www.iss.uni-stuttgart.de/institut/team/Yang-00004/
+
+  - firstname: ["Tianbao"]
+    url: https://people.tamu.edu/~tianbao-yang/
+
+  - firstname: ["Ming-Hsuan"]
+    url: https://faculty.ucmerced.edu/mhyang/
 
 "andersson":
   - firstname: ["Olov"]
@@ -77,6 +89,12 @@
   - firstname: ["You"]
     url: https://scholar.google.com/citations?user=DAuIVp8AAAAJ&hl=en
 
+  - firstname: ["Xingcheng"]
+    url: https://www.ce.cit.tum.de/air/people/xingcheng-zhou-msc/
+
+  - firstname: ["Yang"]
+    url: https://yangzhou.engr.tamu.edu/
+
 "holtz":
   - firstname: ["David"]
     url: https://scholar.google.com/citations?user=gf09DbwAAAAJ&hl=en&oi=sra
@@ -84,6 +102,9 @@
 "yu":
   - firstname: ["Hang"]
     url: https://scholar.google.com/citations?user=yEY9n1EAAAAJ&hl=en
+
+  - firstname: ["Hongkai"]
+    url: https://eecs.utk.edu/?p=16664
 
 "song":
   - firstname: ["Rui"]
@@ -119,7 +140,7 @@
 
 "kaufeld":
   - firstname: ["Marc"]
-    url: https://www.mos.ed.tum.de/en/avs/team/marc-kaufeld/
+    url: https://www.linkedin.com/in/marc-kaufeld/
 
 "betz":
   - firstname: ["Johannes"]
@@ -169,6 +190,9 @@
   - firstname: ["Jiaye"]
     url: https://www.linkedin.com/in/jiaye-tian/
 
+  - firstname: ["Kexin"]
+    url: https://scholar.google.com/citations?user=3npMZzwAAAAJ
+
 "ma":
   - firstname: ["Detao"]
     url: https://orcid.org/0009-0005-8782-0777
@@ -184,6 +208,15 @@
 "li":
   - firstname: ["Jungang"]
     url: https://github.com/LJungang
+
+  - firstname: ["Renjie"]
+    url: https://shadowiterator.github.io/
+
+  - firstname: ["Xiaopeng"]
+    url: https://catslab.engr.wisc.edu/staff/xiaopengli/
+
+  - firstname: ["Jiachen"]
+    url: https://jiachenli94.github.io/
 
 "zan":
   - firstname: ["Yan"]
@@ -204,3 +237,121 @@
 "lorasdagi":
   - firstname: ["Mehmet Efe"]
     url: https://lorasdagi.com/
+
+"wang":
+  - firstname: ["Yuping"]
+    url: https://scholar.google.com/citations?user=HqULCxoAAAAJ
+
+  - firstname: ["Zehao"]
+    url: https://zehaowang983.github.io/
+
+  - firstname: ["Ziran"]
+    url: https://ziranw.github.io/
+
+"xing":
+  - firstname: ["Shuo"]
+    url: https://shuoxing98.github.io/
+
+"cui":
+  - firstname: ["Can"]
+    url: https://cancui19.github.io/
+
+"hua":
+  - firstname: ["Hongyuan"]
+    url: https://scholar.google.com/citations?user=ltI9fEMAAAAJ
+
+"mo":
+  - firstname: ["Zhaobin"]
+    url: https://zhaobinmo.github.io/
+
+"gao":
+  - firstname: ["Xiangbo"]
+    url: https://www.xiangbogao.com/
+
+"you":
+  - firstname: ["Hengxu"]
+    url: https://scholar.google.com/citations?user=Mx6734EAAAAJ
+
+"peng":
+  - firstname: ["Juntong"]
+    url: https://juntongpeng.github.io/
+
+"yan":
+  - firstname: ["Mingxuan"]
+    url: https://waterhyacinthinnanhu.github.io/
+
+"zimmer":
+  - firstname: ["Walter"]
+    url: https://walzimmer.github.io/
+
+"lin":
+  - firstname: ["Fangzhou"]
+    url: https://ark1234.github.io/
+
+"rossi":
+  - firstname: ["Ryan A.", "Ryan"]
+    url: http://ryanrossi.com/
+
+"sun":
+  - firstname: ["Lichao"]
+    url: https://lichao-sun.github.io/
+
+"fan":
+  - firstname: ["Zhiwen"]
+    url: https://zhiwenfan.github.io/
+
+"kang":
+  - firstname: ["Yuhao"]
+    url: https://sites.utexas.edu/gisense/
+
+"greer":
+  - firstname: ["Ross"]
+    url: http://rossgreer.com/
+
+"liu":
+  - firstname: ["Chenxi"]
+    url: https://chenxiliu-dylan.github.io/
+
+"lee":
+  - firstname: ["Eun Hak"]
+    url: https://social-mobility.github.io/
+
+"di":
+  - firstname: ["Xuan"]
+    url: https://sharondi-columbia.wixsite.com/ditectlab
+
+"ye":
+  - firstname: ["Xinyue"]
+    url: https://geography.ua.edu/people/xinyue-ye/
+
+"tomizuka":
+  - firstname: ["Masayoshi"]
+    url: https://msc.berkeley.edu/people/tomizuka.html
+
+"ren":
+  - firstname: ["Liu"]
+    url: https://www.liu-ren.com/
+
+"knoll":
+  - firstname: ["Alois"]
+    url: https://www.ce.cit.tum.de/air/people/prof-dr-ing-habil-alois-knoll/
+
+"ji":
+  - firstname: ["Shuiwang"]
+    url: https://people.tamu.edu/~sji/
+
+"du":
+  - firstname: ["Jing"]
+    url: https://faculty.eng.ufl.edu/ericdu/
+
+"pavone":
+  - firstname: ["Marco"]
+    url: https://web.stanford.edu/~pavone/
+
+"wei":
+  - firstname: ["Hua"]
+    url: https://labs.engineering.asu.edu/hw/
+
+"tu":
+  - firstname: ["Zhengzhong"]
+    url: https://vztu.github.io/
