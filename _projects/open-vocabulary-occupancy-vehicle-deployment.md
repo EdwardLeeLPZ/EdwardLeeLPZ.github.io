@@ -7,7 +7,7 @@ importance: 2
 img: assets/img/project_images/open-vocabulary-occupancy-vehicle-deployment/thumbnail.webp
 year: 2026
 org: Mercedes-Benz AG
-role: "Member of the small vehicle team; model owner, from training data to the inference package on the car; integration and test drives"
+role: Project Leader
 stack: [PyTorch, CUDA, torch.compile, bf16, OpenCV]
 links:
   - name: nxtAIM demonstration (Case 3, AGO++)

@@ -7,7 +7,7 @@ importance: 1
 img: assets/img/project_images/occupancy-auto-labeling-pipeline/thumbnail.webp
 year: 2026
 org: Mercedes-Benz AG
-role: Pipeline design, implementation, production runs and quality verification
+role: Project Leader
 stack: [PyTorch, CUDA, Flyte, Google Cloud Storage, NumPy, Rerun]
 links:
   - name: AGO paper (ICCV 2025)
