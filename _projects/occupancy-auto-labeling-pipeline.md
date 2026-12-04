@@ -99,7 +99,7 @@ flowchart TB
     direction LR
     G["Distillation targets<br/>precomputed once"] --> H["Student model<br/>8 GPUs, 24 epochs"] --> I["Slim checkpoint<br/>252 MB<br/>to the vehicle team"]
   end
-  S1 -->|"detector output cached once"| S2
+  S1 -->|"cached once per frame"| S2
   S2 -->|"30,000 pseudo-label files"| S3
 ```
 
