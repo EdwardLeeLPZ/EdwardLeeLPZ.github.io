@@ -49,6 +49,8 @@ package the car imports, and together we built the integration around it, turnin
 objects, tracking them, nudging the path around blockers and compiling the network, and ran the
 drives.
 
+<div class="table-responsive" markdown="1">
+
 | What went wrong on the car                      | Root cause                                                                       | Fix, at the root                                                                                       | Evidence                                                                    |
 | ----------------------------------------------- | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------- |
 | Every voxel around the bin came out as road     | No class phrase named a bin, and no loss read the labels that did                | A prompt group: one runtime class defined by synonyms, supervised by those labels                      | Figure 2                                                                    |
@@ -57,7 +59,11 @@ drives.
 | The planned path was too jittery to sit in      | Single-frame detections flicker                                                  | World-frame tracking, then a temporal model that fuses the view from 0.5 s earlier                     | Frame-to-frame occupancy IoU ahead of the car 0.818 → 0.838                 |
 | (every model) Does the car run what was tested? | A stateful model is easy to port subtly wrong                                    | Car code and training code run frame by frame on the same drive, plus a check that the history matters | Maximum logit difference 0 over 24 frames                                   |
 
+</div>
+
 Several models appear on this page. They are one lineage, each built from the one before:
+
+<div class="table-responsive" markdown="1">
 
 | Model                   | What changed                                                                     | Role on this page                                        |
 | ----------------------- | -------------------------------------------------------------------------------- | -------------------------------------------------------- |
@@ -66,6 +72,8 @@ Several models appear on this page. They are one lineage, each built from the on
 | Second-region model     | plus drives with kerbside bins mined from a second, urban region                 | recovered two of the three lane-bin drives               |
 | Single-frame model      | plus bins pasted into the lane, with cars and pedestrians as counter-examples    | the reference every later model is compared with         |
 | **Temporal model**      | the single-frame recipe plus the bird's-eye view from 0.5 s earlier              | **drove the demo in Video 1**                            |
+
+</div>
 
 ## The goal: drive around an object nobody labeled, with cameras alone
 
@@ -332,6 +340,8 @@ as the single-frame model, with temporal input as the only change. Of its three 
 only one met the false-positive limit, at 185 voxels, and it shipped under the same rule as before. It
 is a trade, not a free win:
 
+<div class="table-responsive" markdown="1">
+
 | Same acceptance set                                     | Single-frame | Temporal (demo) |
 | ------------------------------------------------------- | ------------ | --------------- |
 | Lone lane bin, hardest drive                            | 12/13 frames | 11/13 frames    |
@@ -339,6 +349,8 @@ is a trade, not a free win:
 | Cars and pedestrians pasted at the roadside, called bin | 26 %         | 15 %            |
 | Frame-to-frame occupancy IoU, whole grid                | 0.717        | 0.746           |
 | Frame-to-frame occupancy IoU, 4–30 m ahead, ±12 m       | 0.818        | 0.838           |
+
+</div>
 
 Frame-to-frame IoU compares the occupancy of consecutive frames after aligning them by the car's
 motion, over 441 frame pairs from three car drives. It is the most direct measure of flicker available
@@ -365,6 +377,8 @@ exactly as training does.**
 Every model after the first drives went through the same gate before it was handed over, and each
 failure on the road added a test to it. It is the part of this project I would reuse first.
 
+<div class="table-responsive" markdown="1">
+
 | Check                                         | What it tests                                  | Bar                            | Single-frame               | Temporal (demo)                           |
 | --------------------------------------------- | ---------------------------------------------- | ------------------------------ | -------------------------- | ----------------------------------------- |
 | Lone bin in the lane, three drives            | the demo situation                             | detected in nearly every frame | 12/13 · 11/11 · 13/13      | 11/13 · 11/11 · 13/13                     |
@@ -373,6 +387,8 @@ failure on the road added a test to it. It is the part of this project I would r
 | Unseen bins pasted into the lane / roadside   | generalisation beyond the test bin             | reported                       | 89 % / 74 %                | 90 % / 65 %                               |
 | Cars and pedestrians pasted at the roadside   | the shortcut copy-paste could teach            | reported                       | 26 % called bin            | 15 % called bin                           |
 | Car code vs training code                     | that the car runs the model that was evaluated | identical                      | 0 of 320,000 voxels differ | maximum logit difference 0 over 24 frames |
+
+</div>
 
 Each delivery was a package rather than a file:
 
